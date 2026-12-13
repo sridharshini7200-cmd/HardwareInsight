@@ -1,0 +1,6 @@
+{
+  "name": "SysLens Hardware Assistant",
+  "description": "Local Linux hardware Q&A assistant powered by allow-listed read-only system inspection tools and grounded reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
